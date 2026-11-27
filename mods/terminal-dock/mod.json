@@ -1,1 +1,1 @@
-{ "place": "none", "title": "Terminal dock", "overlay": { "kind": "dialog", "width": 600, "height": 460 } }
+{ "place": "none", "title": "Terminal dock", "overlay": { "kind": "dialog", "width": 660, "height": 580 } }
